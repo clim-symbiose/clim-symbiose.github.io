@@ -169,11 +169,6 @@ th{font-family:var(--display);font-stretch:90%;font-weight:700;font-size:.85rem;
 @media (max-width:760px){.faq{grid-template-columns:1fr}}
 
 /* Vote AG */
-.inscr{background:var(--accent-soft);border:2px solid var(--accent);border-radius:18px;padding:36px;display:grid;grid-template-columns:1.4fr auto;gap:28px;align-items:center}
-.inscr h2{font-size:clamp(1.7rem,3.6vw,2.4rem)}
-.inscr ul{margin:0;padding-left:1.1em;color:var(--muted)}
-.inscr .btn{font-size:1.05rem;padding:16px 26px;white-space:nowrap}
-@media (max-width:760px){.inscr{grid-template-columns:1fr;padding:24px}.inscr .btn{white-space:normal;justify-content:center}}
 .cta{background:var(--sheet);color:var(--ink);border:2px solid var(--accent);border-radius:18px;padding:44px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:start}
 
 .cta p{color:var(--muted)}
@@ -218,7 +213,6 @@ footer .wrap{display:flex;flex-direction:column;gap:8px;max-width:760px;margin-l
 
 <nav class="nav" aria-label="Rubriques">
   <ul>
-    <li><a href="#inscription">S'inscrire</a></li>
     <li><a href="#essentiel">L'essentiel</a></li>
     <li><a href="#regles">Règles</a></li>
     <li><a href="#bruit">Bruit</a></li>
@@ -238,8 +232,8 @@ footer .wrap{display:flex;flex-direction:column;gap:8px;max-width:760px;margin-l
       <h1>Pouvoir installer une climatisation, <em>avec des règles communes</em></h1>
       <p class="lede">Les étés deviennent difficiles dans certains logements. Nous proposons à l'assemblée générale un cadre clair : ceux qui le souhaitent pourront installer une climatisation à leurs frais, sans groupe en façade, sans nuisance et sans risque pour l'immeuble.</p>
       <div class="actions">
-        <a class="btn primary" href="#inscription">Inscrire mon logement</a>
-        <a class="btn ghost" href="#regles">Voir les règles</a>
+        <a class="btn primary" href="#regles">Voir les règles</a>
+        <a class="btn ghost" href="#vote">Comment voter</a>
       </div>
     </div>
     <figure class="photo">
@@ -250,23 +244,6 @@ footer .wrap{display:flex;flex-direction:column;gap:8px;max-width:760px;margin-l
 </div>
 
 <main>
-  <section id="inscription">
-    <div class="wrap">
-      <div class="inscr">
-        <div style="display:flex;flex-direction:column;gap:12px">
-          <span class="eyebrow">Avant le 10 décembre 2026</span>
-          <h2>Vous voulez la clim ? Inscrivez votre logement</h2>
-          <p style="margin:0">L'AG du 17 décembre autorisera nommément les logements inscrits. Sinon, il faudra attendre l'AG de l'année prochaine.</p>
-          <ul>
-            <li>Réservé aux propriétaires</li>
-            <li>Sans engagement : s'inscrire n'oblige pas à installer</li>
-            <li>Chaque installation reste soumise à l'accord du syndic et à l'avis de l'urbanisme</li>
-          </ul>
-        </div>
-        <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSckHmjQh3q6ZA77HrOXW_WnfTB1cc7gdB6q55fsdMutentnfA/viewform" target="_blank" rel="noopener">S'inscrire en 1 minute</a>
-      </div>
-    </div>
-  </section>
   <section id="essentiel">
     <div class="wrap">
       <div class="head">
@@ -349,14 +326,14 @@ footer .wrap{display:flex;flex-direction:column;gap:8px;max-width:760px;margin-l
     <div class="wrap">
       <div class="head">
         <span class="eyebrow">À l'AG</span>
-        <h2>Une résolution, un cadre commun</h2>
-        <p class="lede">L'AG vote un cadre commun et autorise nommément les logements inscrits. Ensuite, chaque propriétaire inscrit dépose simplement son dossier auprès du syndic, sans nouvelle AG.</p>
+        <h2>Une seule résolution, votée une fois pour toutes</h2>
+        <p class="lede">L'AG vote un cadre commun. Ensuite, chaque copropriétaire qui le souhaite dépose simplement son dossier auprès du syndic, sans nouvelle AG.</p>
       </div>
       <div class="votes">
         <div class="vote">
           <span class="n">À l'AG du 17 décembre</span>
           <h3>Autoriser l'installation, selon le cahier des charges</h3>
-          <p>L'assemblée autorise les propriétaires des logements inscrits sur la liste à installer une climatisation à leurs frais, réversible ou non, dans le strict respect du cahier des charges, approuvé en même temps et modifiable seulement par une nouvelle AG. Un logement non inscrit pourra être ajouté lors d'une prochaine AG.</p>
+          <p>L'assemblée autorise tout copropriétaire qui le souhaite à installer une climatisation à ses frais, réversible ou non, dans le strict respect du cahier des charges, approuvé en même temps et modifiable seulement par une nouvelle AG.</p>
           <span class="maj">Majorité de tous les copropriétaires (article 25), avec second vote à la majorité simple si au moins un tiers des voix est atteint</span>
         </div>
         <div class="vote">
@@ -438,7 +415,7 @@ footer .wrap{display:flex;flex-direction:column;gap:8px;max-width:760px;margin-l
             <li>Donnez un pouvoir à un copropriétaire de votre choix. Vous pouvez aussi nous le confier : <a href="https://docs.google.com/forms/d/e/1FAIpQLScvx8tQ1oYOK_YtWfXeAToo8x1i4-lZtrK7F7fDlGrPd80pjA/viewform" target="_blank" rel="noopener" style="color:inherit;font-weight:700">contactez-nous via le formulaire</a>.</li>
             <li>Ou votez par correspondance : directement en ligne sur votre espace client Atrium, ou avec le formulaire papier joint à la convocation. Votre vote doit parvenir au syndic au plus tard le <strong>13 décembre 2026</strong>.</li>
           </ol>
-          <p><strong>Privilégiez le pouvoir.</strong> La liste des logements inscrits pourrait être ajoutée à la résolution pendant l'AG : dans ce cas, un vote par correspondance n'est plus pris en compte, alors qu'un pouvoir s'adapte.</p>
+          <p>Vous hésitez ? Le pouvoir est plus sûr : si la résolution est légèrement modifiée pendant l'AG, un vote par correspondance n'est plus pris en compte, alors qu'un pouvoir s'adapte.</p>
         </div>
       </div>
     </div>
